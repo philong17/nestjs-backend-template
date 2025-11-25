@@ -1,0 +1,24 @@
+dist/
+node_modules/
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+package-lock.json
+.env
+*.local
+
+#forge
+forge.yaml
+
+#serena 
+project.yml
+
+*.pkl
+.jest-cache-e2e/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
